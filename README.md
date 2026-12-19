@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal — Aptología (1664 estudios)
+# Estudios de vivienda: Portugal — Aptología (1665 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1336,6 +1336,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Oeiras (Portugal) vs Sobradinho (Brasil): Oeiras (Portugal) es 5,9 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-40acba.readthedocs.io/es/latest/comparar-venta-oeiras-pt-vs-sobradinho-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-oeiras-pt-vs-sobradinho-br>
 - [Venta en Oeiras (Portugal) vs Troyes (Francia): Oeiras (Portugal) es 7,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-40acba.readthedocs.io/es/latest/comparar-venta-oeiras-pt-vs-troyes-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-oeiras-pt-vs-troyes-fr>
 - [Venta en Oeiras (Portugal) vs Versailles (Francia): Oeiras (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-40acba.readthedocs.io/es/latest/comparar-venta-oeiras-pt-vs-versailles-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-oeiras-pt-vs-versailles-fr>
+- [Venta en Olhão (Portugal) vs Pelotas (Brasil): Olhão (Portugal) es 8,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-40acba.readthedocs.io/es/latest/comparar-venta-olhao-pt-vs-pelotas-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-olhao-pt-vs-pelotas-br>
 - [Venta en Olhão (Portugal) vs Presidente Perón (Argentina): Olhão (Portugal) es 2,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-40acba.readthedocs.io/es/latest/comparar-venta-olhao-pt-vs-presidente-peron-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-olhao-pt-vs-presidente-peron-ar>
 - [Venta en Olhão (Portugal) vs Saint-Jean-de-Monts (Francia): Olhão (Portugal) es 2,7 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-40acba.readthedocs.io/es/latest/comparar-venta-olhao-pt-vs-saint-jean-de-monts-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-olhao-pt-vs-saint-jean-de-monts-fr>
 - [Venta en Olhão (Portugal) vs San Luis (Argentina): Olhão (Portugal) es 4,9 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-40acba.readthedocs.io/es/latest/comparar-venta-olhao-pt-vs-san-luis-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-olhao-pt-vs-san-luis-ar>
